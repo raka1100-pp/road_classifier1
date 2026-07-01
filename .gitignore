@@ -1,0 +1,28 @@
+# Virtual Environment
+venv311/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Flask
+instance/
+
+# Model (opsional jika ukurannya besar)
+*.h5
+*.keras
+*.ckpt
+
+# Sistem operasi
+.DS_Store
+Thumbs.db

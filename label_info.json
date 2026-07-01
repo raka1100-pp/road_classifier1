@@ -1,0 +1,15 @@
+{
+    "class_indices": {
+        "Normal": 0,
+        "Pothole": 1
+    },
+    "class_names": [
+        "Normal",
+        "Pothole"
+    ],
+    "img_size": [
+        224,
+        224
+    ],
+    "threshold": 0.5
+}
